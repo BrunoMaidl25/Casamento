@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bianca e Bruno | 20 de fevereiro de 2027</title>
+  <meta name="description" content="Bianca e Bruno vão se casar! Sábado, 20 de fevereiro de 2027, às 11h, em Campo Largo/PR.">
+  <meta name="theme-color" content="#2B1D40">
+
+  <!-- Prévia ao compartilhar no WhatsApp.
+       Troque SEU-USUARIO e NOME-DO-REPOSITORIO pelo endereço real do site. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bianca e Bruno vão se casar 💜">
+  <meta property="og:description" content="Sábado, 20 de fevereiro de 2027, às 11h. Toque para abrir o convite.">
+  <meta property="og:image" content="https://brunomaidl25.github.io/Casamento/img/compartilhar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://brunomaidl25.github.io/Casamento/">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%234A2D6E'/%3E%3Cpath d='M32 46s-13-8-13-17a7 7 0 0 1 13-3.6A7 7 0 0 1 45 29c0 9-13 17-13 17z' fill='%23E9DFF5'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/great-vibes-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="travado">
+
+  <!-- ============ ENVELOPE DE ABERTURA ============ -->
+  <div class="intro" id="intro">
+    <div class="intro-topo">
+      <p class="intro-de">Você recebeu um convite de</p>
+      <p class="intro-nomes">Bianca &amp; Bruno</p>
+    </div>
+
+    <div class="envelope" id="envelope">
+      <div class="env-fundo"></div>
+      <div class="env-carta"><img src="img/convite.jpg" alt=""></div>
+      <div class="env-bolso">
+        <p class="env-para">Para você, com amor</p>
+        <img class="env-lav" src="img/lavanda-2.webp" alt="">
+      </div>
+      <div class="env-aba"></div>
+      <button class="selo" id="selo" type="button" aria-label="Abrir o convite">
+        <span>B&amp;B</span>
+      </button>
+    </div>
+
+    <p class="intro-dica">Toque no selo para abrir</p>
+  </div>
+
+  <main class="pagina">
+
+    <!-- ============ CAPA ============ -->
+    <section class="capa" id="inicio">
+      <img class="lav lav-tl" src="img/lavanda-1.webp" alt="">
+      <p class="capa-sobre">Com muito amor, nós</p>
+      <h1 class="nomes">
+        <span class="n1">Bianca<span class="e"> e</span></span>
+        <span class="n2">Bruno</span>
+      </h1>
+
+      <div class="arco-wrap">
+        <figure class="arco">
+          <img src="img/noivos.jpg" alt="Bianca e Bruno, ele de terno azul-marinho e ela de vestido branco" width="900" height="1600">
+        </figure>
+        <img class="lav lav-br" src="img/lavanda-2.webp" alt="">
+      </div>
+
+      <p class="capa-convite">Convidamos você e sua família para celebrar o nosso casamento.</p>
+
+      <div class="data-bloco" aria-label="Sábado, 20 de fevereiro de 2027, às 11 horas">
+        <div class="data-lado">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><circle cx="8.5" cy="13.5" r=".6"/><circle cx="12" cy="13.5" r=".6"/><circle cx="15.5" cy="13.5" r=".6"/><circle cx="8.5" cy="16.5" r=".6"/><circle cx="12" cy="16.5" r=".6"/></svg>
+          <span>Sábado</span>
+        </div>
+        <div class="data-meio">
+          <b>20</b>
+          <span>Fevereiro</span>
+          <span>2027</span>
+        </div>
+        <div class="data-lado">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12h3.5"/></svg>
+          <span class="hora">11h00</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTAGEM ============ -->
+    <section class="contagem" aria-label="Contagem regressiva">
+      <p id="contagem">Sábado, 20 de fevereiro de 2027.</p>
+    </section>
+
+    <!-- ============ VERSÍCULO ============ -->
+    <section class="versiculo">
+      <blockquote>
+        <p>“Para que todos vejam que foi a mão do Senhor que fez isso.”</p>
+        <cite>Isaías 41:20</cite>
+      </blockquote>
+    </section>
+
+    <!-- ============ NOSSA HISTÓRIA ============ -->
+    <section class="secao historia" id="historia">
+      <h2>Nossa história</h2>
+      <p class="secao-intro">Alguns dos momentos que nos trouxeram até aqui. Toque numa foto para ampliar.</p>
+      <div class="galeria" id="galeria"></div>
+    </section>
+
+    <!-- ============ O GRANDE DIA ============ -->
+    <section class="secao" id="local">
+      <h2>O grande dia</h2>
+      <div class="moldura">
+        <p class="dia-data">Sábado, 20 de fevereiro de 2027</p>
+
+        <dl class="programa">
+          <div><dt>11h00</dt><dd>Cerimônia</dd></div>
+          <div><dt>Em seguida</dt><dd>Almoço</dd></div>
+          <div><dt>Depois</dt><dd>Piscina liberada</dd></div>
+        </dl>
+
+        <div class="divisor" aria-hidden="true"><span></span><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg><span></span></div>
+
+        <div class="endereco">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 15 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg>
+          <p class="local-nome" id="localNome"></p>
+          <p class="local-end" id="localEnd"></p>
+        </div>
+
+        <p class="almoco">Após a cerimônia, será servido um delicioso almoço, e a sua presença tornará este momento ainda mais especial.</p>
+
+        <div class="botoes">
+          <a class="botao" id="linkMaps" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.5 3.5 6.8v13l5.5-2.3 6 2.3 5.5-2.3v-13L15 6.8z"/><path d="M9 4.5v13M15 6.8v13"/></svg>
+            Google Maps
+          </a>
+          <a class="botao" id="linkWaze" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4 4 10.5l6.6 2.9L13.5 20z"/></svg>
+            Waze
+          </a>
+          <a class="botao botao-cheio botao-largo" id="linkAgenda" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>
+            Salvar na agenda
+          </a>
+        </div>
+      </div>
+
+      <div class="mapa">
+        <iframe id="mapa" title="Mapa até a Chácara da Família" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <!-- ============ AO AR LIVRE ============ -->
+    <section class="secao ar-livre" id="ar-livre">
+      <svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      <h2>Um casamento ao ar livre!</h2>
+      <div class="ar-livre-texto">
+        <p>Nosso casamento será durante o dia e ao ar livre. Por isso, recomendamos roupas leves e frescas, além de calçados confortáveis para aproveitar melhor o ambiente da chácara.</p>
+        <p>Não esqueçam o protetor solar e, se desejarem, óculos de sol.</p>
+        <p>Queremos que todos estejam confortáveis para aproveitar cada momento conosco!</p>
+      </div>
+    </section>
+
+    <!-- ============ PISCINA ============ -->
+    <section class="secao piscina" id="piscina">
+      <h2>Hora da piscina!</h2>
+      <p class="piscina-chamada">Depois da festa, é hora de aproveitar a piscina!</p>
+      <div class="piscina-texto">
+        <p>Queremos que vocês aproveitem nosso dia ao máximo!</p>
+        <p>Após a cerimônia, as fotos protocolares e o almoço, a piscina estará liberada para quem quiser curtir esse momento com a gente!</p>
+        <p>Para aproveitar com conforto, pedimos que quem desejar entrar na piscina leve seus itens pessoais:</p>
+      </div>
+
+      <ul class="levar">
+        <li>
+          <span class="levar-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3v3.5C8.5 8.5 7 9.5 7 12c0 2 1 3.5 1 5 1.6.4 2.3 1.6 2.5 3.5h3c.2-1.9.9-3.1 2.5-3.5 0-1.5 1-3 1-5 0-2.5-1.5-3.5-1.5-5.5V3"/><path d="M8.5 6.5C9.5 8.3 10.7 9 12 9s2.5-.7 3.5-2.5"/></svg></span>
+          <span>Roupa de banho adequada (maiô, shorts de banho ou roupas próprias para piscina)</span>
+        </li>
+        <li>
+          <span class="levar-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 0 4.5 2.5 4.5 6 0 3-1 5-1.2 8-.2 2.5-1.3 4-3.3 4s-3.1-1.5-3.3-4C8.5 14 7.5 12 7.5 9c0-3.5 1.5-6 4.5-6z"/><path d="M12 6v3.5M8 12c1.6-1 2.8-2 4-2.5 1.2.5 2.4 1.5 4 2.5"/></svg></span>
+          <span>Chinelo</span>
+        </li>
+        <li>
+          <span class="levar-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18"/><path d="M6.5 5v14.5h11V5"/><path d="M6.5 15h11M6.5 17h11"/></svg></span>
+          <span>Toalha</span>
+        </li>
+        <li>
+          <span class="levar-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="lente" d="M3.5 10h7v2.3a3.2 3.2 0 0 1-3.2 3.2h-.6a3.2 3.2 0 0 1-3.2-3.2zM13.5 10h7v2.3a3.2 3.2 0 0 1-3.2 3.2h-.6a3.2 3.2 0 0 1-3.2-3.2z"/><path d="M10.5 11c.6-.7 2.4-.7 3 0M3.5 10 2.5 8M20.5 10l1-2"/></svg></span>
+          <span>Óculos de sol e outros acessórios para aproveitar o dia</span>
+        </li>
+      </ul>
+
+      <div class="recadinho">
+        <p class="recadinho-titulo">Um recadinho importante</p>
+        <p>Pedimos que evitem biquínis e sungas, dando preferência a opções de banho mais discretas e confortáveis.</p>
+      </div>
+
+      <div class="aviso-criancas">
+        <span class="levar-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.6"/><path d="M6 6l3.4 3.4M18 6l-3.4 3.4M6 18l3.4-3.4M18 18l-3.4-3.4"/></svg></span>
+        <p class="aviso-criancas-titulo">Atenção aos pais e responsáveis!</p>
+        <p>Como teremos piscina disponível, pedimos que as crianças estejam sempre acompanhadas e sob a supervisão de seus pais ou responsáveis. A responsabilidade pela segurança e pelos cuidados das crianças será dos adultos que as acompanham.</p>
+        <p class="aviso-criancas-forte">Não deixem as crianças sozinhas na piscina em nenhum momento, mesmo que saibam nadar.</p>
+        <p>Nossa intenção é que todos aproveitem com alegria, tranquilidade e segurança!</p>
+      </div>
+
+      <p class="piscina-fim">A ideia é aproveitar, dar boas risadas e celebrar juntos esse dia tão especial!</p>
+      <p class="piscina-assinatura">Esperamos vocês!</p>
+    </section>
+
+    <!-- ============ CONFIRMAÇÃO ============ -->
+    <section class="secao confirmar" id="confirmar">
+      <h2>Confirme sua presença!</h2>
+      <div class="confirmar-texto">
+        <p>Estamos preparando tudo com muito carinho e queremos muito contar com você nesse dia tão especial!</p>
+        <p>Para confirmar sua presença, basta acessar o formulário disponível nesta página e selecionar seu nome na lista de convidados.</p>
+        <p>Caso tenha acompanhantes incluídos no seu convite, lembre-se de adicionar também os nomes deles no momento da confirmação.</p>
+        <p>Pedimos que confira com atenção os nomes antes de finalizar o formulário, pois nossa lista será utilizada para organizar os lugares, a alimentação e todos os detalhes da recepção.</p>
+        <p class="confirmar-atencao"><strong>Atenção:</strong> a confirmação é individual e válida somente para as pessoas que constam em nosso convite.</p>
+        <p>Agradecemos muito pela colaboração e esperamos celebrar esse momento tão especial com vocês!</p>
+        <p class="assinatura">Com carinho,<span>Bianca &amp; Bruno</span></p>
+      </div>
+
+      <form class="form rsvp" id="formRsvp" novalidate>
+        <p class="prazo" id="rsvpPrazo" hidden></p>
+
+        <div class="campo" id="campoBusca">
+          <label for="buscaNome">Digite seu nome para encontrá-lo na lista</label>
+          <input type="search" id="buscaNome" autocomplete="off" autocapitalize="words" spellcheck="false"
+                 placeholder="Nome e sobrenome" aria-controls="resultados" aria-describedby="buscaAjuda">
+          <small class="ajuda" id="buscaAjuda">Digite pelo menos 3 letras.</small>
+          <ul class="resultados" id="resultados" hidden></ul>
+          <p class="nao-achou" id="naoAchou" hidden>
+            Não encontramos esse nome. Confira a grafia<span id="naoAchouWpp">, ou <a id="linkNaoAchou" target="_blank" rel="noopener">fale com a gente pelo WhatsApp</a></span>.
+          </p>
+          <p class="nao-achou" id="erroBusca" hidden>Não conseguimos buscar agora. Verifique sua internet e tente de novo.</p>
+        </div>
+
+        <div class="convite-card" id="conviteCard" hidden>
+          <div class="convite-topo">
+            <p class="convite-titulo">Seu convite</p>
+            <button type="button" class="link-btn" id="trocarNome">Não sou eu</button>
+          </div>
+          <p class="ja-respondido" id="jaRespondido" hidden></p>
+          <p class="convite-instr" id="conviteInstr">Marque quem vai ao casamento:</p>
+          <ul class="pessoas" id="listaPessoas"></ul>
+
+          <div class="acomp" id="acompArea" hidden>
+            <p class="convite-instr" id="acompInstr"></p>
+            <div class="acomp-campos" id="acompCampos"></div>
+            <button type="button" class="link-btn" id="addAcomp">+ Adicionar acompanhante</button>
+          </div>
+        </div>
+
+        <label class="campo" id="campoRecado" hidden>
+          <span>Recado para os noivos (opcional)</span>
+          <textarea id="rsvpRecado" rows="3" placeholder="Deixe uma mensagem carinhosa"></textarea>
+        </label>
+
+        <div class="resumo" id="resumo" hidden aria-live="polite"></div>
+
+        <p class="erro-envio" id="erroEnvio" hidden>
+          Não conseguimos enviar sua resposta agora. Verifique sua internet e tente de novo<span id="erroEnvioWpp">, ou <a id="linkErroWpp" target="_blank" rel="noopener">envie pelo WhatsApp</a></span>.
+        </p>
+
+        <button class="botao botao-cheio botao-largo" type="submit" id="btnEnviar" hidden>
+          <svg class="ic-wpp" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A7.8 7.8 0 1 1 8.6 18.6z"/></svg>
+          <svg class="ic-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>
+          <span id="txtEnviar">Confirmar presença</span>
+        </button>
+      </form>
+
+      <div class="sucesso" id="sucesso" tabindex="-1" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg>
+        <p class="sucesso-titulo" id="sucessoTitulo"></p>
+        <p id="sucessoTexto"></p>
+        <button type="button" class="link-btn" id="outroConvite">Responder outro convite</button>
+      </div>
+    </section>
+
+    <!-- ============ PRESENTES ============ -->
+    <section class="secao presentes" id="presentes">
+      <h2>Nossa lista de presentes</h2>
+      <div class="presentes-texto">
+        <p>Preparamos uma lista de presentes simbólicos para quem desejar nos presentear nessa nova fase da nossa vida.</p>
+        <p>Os itens representam coisas que gostaríamos de ter em nosso novo lar. Quem escolher algum presente da lista poderá contribuir com o valor correspondente através do Pix.</p>
+        <p>Nossa maior alegria será ter vocês ao nosso lado, compartilhando esse momento tão especial conosco.</p>
+        <p>E, se preferirem nos presentear com algo diferente e entregar pessoalmente, também ficaremos muito felizes!</p>
+        <p>Sintam-se totalmente à vontade. O carinho, a amizade e a presença de cada um de vocês já são presentes enormes para nós.</p>
+        <p class="assinatura">Com muito amor,<span>Bianca &amp; Bruno</span></p>
+      </div>
+      <div class="pix-info" data-pix></div>
+      <ul class="lista" id="listaPresentes"></ul>
+    </section>
+
+    <!-- ============ RODAPÉ ============ -->
+    <footer class="rodape">
+      <div class="divisor" aria-hidden="true"><span></span><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg><span></span></div>
+      <p class="rodape-carinho">Com carinho,</p>
+      <p class="rodape-nomes">Bianca &amp; Bruno</p>
+      <p class="rodape-data">20 de fevereiro de 2027</p>
+      <a class="rodape-link" href="img/convite.jpg" download="Convite Bianca e Bruno.jpg">Baixar o convite</a>
+      <div class="pix-info pix-rodape" data-pix></div>
+      <p class="rodape-autor">Site feito com muito carinho pelo noivo.</p>
+      <p class="rodape-credito">Música: “Canon in D Major”, Kevin MacLeod (incompetech.com), licença CC BY 4.0</p>
+      <img class="lav lav-rodape" src="img/lavanda-2.webp" alt="">
+    </footer>
+  </main>
+
+  <!-- ============ PIX (folha inferior) ============ -->
+  <div class="folha-fundo" id="folhaFundo" hidden></div>
+  <div class="folha" id="folha" role="dialog" aria-modal="true" aria-labelledby="folhaTitulo" hidden>
+    <button class="fechar" id="folhaFechar" type="button" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <p class="folha-titulo" id="folhaTitulo" tabindex="-1"></p>
+    <p class="folha-valor" id="folhaValor"></p>
+    <label class="campo campo-valor" id="campoLivre" hidden>
+      <span>Quanto você quer dar?</span>
+      <div class="valor-input"><em>R$</em><input type="text" id="valorLivre" inputmode="decimal" placeholder="0,00"></div>
+    </label>
+
+    <button class="botao botao-cheio botao-largo" id="btnCopiar" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></svg>
+      <span id="txtCopiar">Copiar código Pix</span>
+    </button>
+    <p class="folha-passo" id="folhaPasso">No app do seu banco, escolha <strong>Pix copia e cola</strong> e cole o código. O valor já vem preenchido.</p>
+
+    <div class="qr-area">
+      <div class="qr" id="qr"></div>
+      <p>Ou escaneie de outro celular</p>
+    </div>
+    <p class="folha-chave" id="folhaChave" hidden></p>
+  </div>
+
+  <!-- ============ FOTOS AMPLIADAS ============ -->
+  <div class="luz" id="luz" role="dialog" aria-modal="true" aria-label="Fotos" hidden>
+    <button class="fechar fechar-claro" id="luzFechar" type="button" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="luz-trilho" id="luzTrilho"></div>
+    <p class="luz-legenda" id="luzLegenda"></p>
+  </div>
+
+  <button class="musica" id="btnMusica" type="button" aria-label="Pausar a música" hidden>
+    <svg class="ic-tocar" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>
+    <svg class="ic-pausa" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+  </button>
+
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/qrcode.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
