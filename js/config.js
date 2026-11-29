@@ -108,7 +108,14 @@ window.CASAMENTO = {
     { nomes: ["Wesley Silveira"] },
     { nomes: ["Priscila Motta"] },
     { nomes: ["Ezequiel Motta"] },
-    { nomes: ["Samy Motta"] }
+    { nomes: ["Samy Motta"] },
+    { nomes: ["Cristiane Santi", "Almir Santi", "Eduarda Santi", "Bruna Santi", "Viviane de Oliveira Machado", "Rafaela Kiczevi dos Santos"] },
+    { nomes: ["José Hilton Galdino"] },
+    { nomes: ["Leonice Galdino"] },
+    { nomes: ["Ana Beatriz Oliveira"] },
+    { nomes: ["Letícia Oliveira"] },
+    { nomes: ["Cláudio Oliveira"] },
+    { nomes: ["Lucia Oliveira"] }
   ],
 
   /* ---------- PIX ----------
