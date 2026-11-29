@@ -265,6 +265,12 @@ html.js body.revelado .arco { animation: surgir 1.4s .6s both; }
 /* ============================================================
    CONTAGEM
    ============================================================ */
+/* ---------- dress code ---------- */
+.dress-code { padding: .6rem 1rem 2.6rem; text-align: center; }
+.dress-code-link { display: block; max-width: 34rem; margin: 0 auto; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 22px rgba(43, 29, 64, .14); }
+.dress-code-link img { display: block; width: 100%; height: auto; }
+.dress-code-dica { margin-top: .7rem; font-size: .95rem; font-style: italic; color: var(--tinta-suave); }
+
 .contagem {
   padding: 2.4rem 1.8rem;
   background: var(--nevoa);
