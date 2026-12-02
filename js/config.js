@@ -115,7 +115,9 @@ window.CASAMENTO = {
     { nomes: ["Ana Beatriz Oliveira"] },
     { nomes: ["Letícia Oliveira"] },
     { nomes: ["Cláudio Oliveira"] },
-    { nomes: ["Lucia Oliveira"] }
+    { nomes: ["Lucia Oliveira"] },
+    { nomes: ["Dulceia Alegri"] },
+    { nomes: ["Jennifer Alves"] }
   ],
 
   /* ---------- PIX ----------
