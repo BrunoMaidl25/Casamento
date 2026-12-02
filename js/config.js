@@ -48,7 +48,7 @@ window.CASAMENTO = {
     { nomes: ["Camila Assis", "Odenir Pomponet"], mesa: 3 },
     { nomes: ["Luzia Nogueira"] },
     { nomes: ["Luiz Assis Pomponet"], mesa: 2 },
-    { nomes: ["Alex Nogueira"], mesa: 3 },
+    { nomes: ["Alex Nogueira", "Ceia Carneiro Alegri"], mesa: 3 },
     { nomes: ["Wezio Oliveira"], mesa: 3 },
     { nomes: ["Alecia Sampaio"], mesa: 3 },
     { nomes: ["Jucelia Maidl"], mesa: 1 },
