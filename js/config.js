@@ -78,7 +78,7 @@ window.CASAMENTO = {
     { nomes: ["Adriele Moreira", "William"], mesa: 5 },
     { nomes: ["Alice"], mesa: 5 },
     { nomes: ["Eduardo", "Erica"], mesa: 7 },
-    { nomes: ["Thiago", "Tayná"], mesa: 7 },
+    { nomes: ["Thiago", "Tayná", "Josué"], mesa: 7 },
     { nomes: ["Carlos Nunes"] },
     { nomes: ["Antônia Pomponet"] },
     { nomes: ["Luana Caccia"], mesa: 7 },
